@@ -8,15 +8,16 @@ class Solution:
     def inorderTraversal(self, root: Optional[TreeNode]) -> List[int]:
         res = []
 
-        def postorder(node):
+        def Inorder(node):
             if not node:
                 return
             
-            postorder(node.left)
+            Inorder(node.left)
             res.append(node.val)
-            postorder(node.right)
+            Inorder(node.right)
         
-        postorder(root)
+        I
+        Inorder(root)
 
         return res
         
